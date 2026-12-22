@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "latest_app_version": "0.14.1",
+  "apk_url": "",
+  "apps": {
+    "0.14.0": {
+      "packs": []
+    },
+    "0.14.1": {
+      "packs": []
+    }
+  }
+}
