@@ -55,6 +55,14 @@
           "size": 5388,
           "sha256": "a4ef7dd79e05ccada3d99717b5930604f05dfa24d2eda3982201da770c4a8335",
           "notes": "Pantalla de carga: solo Actualizar y Cerrar"
+        },
+        {
+          "id": "0.14.1-7",
+          "content_version": 7,
+          "file": "packs/0.14.1/0.14.1-7.pck",
+          "size": 37992,
+          "sha256": "3760dd0732211da05227e1ec1968bef85b30a34dd0647004ce29394f607e4543",
+          "notes": "Nueva moneda: Cristales (tienda)"
         }
       ]
     },
@@ -99,6 +107,14 @@
           "size": 5388,
           "sha256": "a4ef7dd79e05ccada3d99717b5930604f05dfa24d2eda3982201da770c4a8335",
           "notes": "Pantalla de carga: solo Actualizar y Cerrar"
+        },
+        {
+          "id": "0.15.0-6",
+          "content_version": 6,
+          "file": "packs/0.15.0/0.15.0-6.pck",
+          "size": 37992,
+          "sha256": "3760dd0732211da05227e1ec1968bef85b30a34dd0647004ce29394f607e4543",
+          "notes": "Nueva moneda: Cristales (tienda)"
         }
       ]
     }
