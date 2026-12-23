@@ -95,6 +95,14 @@
           "size": 29784,
           "sha256": "0406a65039cb43c3d575cba3dc52a74b2a8c2310af6e01360aff973ac640b014",
           "notes": "Turno de 25 segundos fijos contra la IA"
+        },
+        {
+          "id": "0.14.1-12",
+          "content_version": 12,
+          "file": "packs/0.14.1/0.14.1-12.pck",
+          "size": 731952,
+          "sha256": "f90587e1862318f0ee09b23b1972271954df022f20f722bbe65676888c0dce10",
+          "notes": "Ilustraciones nuevas para 4 cartas"
         }
       ]
     },
@@ -179,6 +187,14 @@
           "size": 29784,
           "sha256": "0406a65039cb43c3d575cba3dc52a74b2a8c2310af6e01360aff973ac640b014",
           "notes": "Turno de 25 segundos fijos contra la IA"
+        },
+        {
+          "id": "0.15.0-11",
+          "content_version": 11,
+          "file": "packs/0.15.0/0.15.0-11.pck",
+          "size": 731952,
+          "sha256": "f90587e1862318f0ee09b23b1972271954df022f20f722bbe65676888c0dce10",
+          "notes": "Ilustraciones nuevas para 4 cartas"
         }
       ]
     }
