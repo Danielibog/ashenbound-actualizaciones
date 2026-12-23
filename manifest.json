@@ -111,6 +111,14 @@
           "size": 667348,
           "sha256": "f244b4ec336c5e9c234f93cead7146249dbcdb30076d3efb3584a02034d11f3f",
           "notes": "Ilustraciones nuevas para 3 cartas"
+        },
+        {
+          "id": "0.14.1-14",
+          "content_version": 14,
+          "file": "packs/0.14.1/0.14.1-14.pck",
+          "size": 660804,
+          "sha256": "36c81775bd61a9857eefcec98f71fc61bf78515f81ffe5edddd7fa7d7e13f96e",
+          "notes": "Nueva intro de Ibogix Studios"
         }
       ]
     },
@@ -211,6 +219,14 @@
           "size": 667348,
           "sha256": "f244b4ec336c5e9c234f93cead7146249dbcdb30076d3efb3584a02034d11f3f",
           "notes": "Ilustraciones nuevas para 3 cartas"
+        },
+        {
+          "id": "0.15.0-13",
+          "content_version": 13,
+          "file": "packs/0.15.0/0.15.0-13.pck",
+          "size": 660804,
+          "sha256": "36c81775bd61a9857eefcec98f71fc61bf78515f81ffe5edddd7fa7d7e13f96e",
+          "notes": "Nueva intro de Ibogix Studios"
         }
       ]
     }
