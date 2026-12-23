@@ -47,6 +47,14 @@
           "size": 80624,
           "sha256": "5c696c7c9ed0e0a56c9b0a1a058de501424bc4b5a45833fc8adb2aa1e72d6e15",
           "notes": "Multijugador en línea: buscar partida, partidas con código, 25 s por turno y victoria por abandono; derrota da 5 Cenizas"
+        },
+        {
+          "id": "0.14.1-6",
+          "content_version": 6,
+          "file": "packs/0.14.1/0.14.1-6.pck",
+          "size": 5388,
+          "sha256": "a4ef7dd79e05ccada3d99717b5930604f05dfa24d2eda3982201da770c4a8335",
+          "notes": "Pantalla de carga: solo Actualizar y Cerrar"
         }
       ]
     },
@@ -83,6 +91,14 @@
           "size": 80624,
           "sha256": "5c696c7c9ed0e0a56c9b0a1a058de501424bc4b5a45833fc8adb2aa1e72d6e15",
           "notes": "Multijugador en línea: buscar partida, partidas con código, 25 s por turno y victoria por abandono; derrota da 5 Cenizas"
+        },
+        {
+          "id": "0.15.0-5",
+          "content_version": 5,
+          "file": "packs/0.15.0/0.15.0-5.pck",
+          "size": 5388,
+          "sha256": "a4ef7dd79e05ccada3d99717b5930604f05dfa24d2eda3982201da770c4a8335",
+          "notes": "Pantalla de carga: solo Actualizar y Cerrar"
         }
       ]
     }
