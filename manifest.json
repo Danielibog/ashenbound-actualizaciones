@@ -39,6 +39,14 @@
           "size": 41172,
           "sha256": "c74a6025ec8e54844aed20f0d955bce8472ececa03df503fd59d63560076af7f",
           "notes": "Cenizas por victoria: 15 contra la IA y 25 contra otro jugador"
+        },
+        {
+          "id": "0.14.1-5",
+          "content_version": 5,
+          "file": "packs/0.14.1/0.14.1-5.pck",
+          "size": 80624,
+          "sha256": "5c696c7c9ed0e0a56c9b0a1a058de501424bc4b5a45833fc8adb2aa1e72d6e15",
+          "notes": "Multijugador en línea: buscar partida, partidas con código, 25 s por turno y victoria por abandono; derrota da 5 Cenizas"
         }
       ]
     },
@@ -67,6 +75,14 @@
           "size": 41172,
           "sha256": "c74a6025ec8e54844aed20f0d955bce8472ececa03df503fd59d63560076af7f",
           "notes": "Cenizas por victoria: 15 contra la IA y 25 contra otro jugador"
+        },
+        {
+          "id": "0.15.0-4",
+          "content_version": 4,
+          "file": "packs/0.15.0/0.15.0-4.pck",
+          "size": 80624,
+          "sha256": "5c696c7c9ed0e0a56c9b0a1a058de501424bc4b5a45833fc8adb2aa1e72d6e15",
+          "notes": "Multijugador en línea: buscar partida, partidas con código, 25 s por turno y victoria por abandono; derrota da 5 Cenizas"
         }
       ]
     }
