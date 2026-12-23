@@ -87,6 +87,14 @@
           "size": 29896,
           "sha256": "486dae9f6d890565e80aeafd2a055b3606eb1ce1df73fb988ec6fbddaade5a7f",
           "notes": "Turno de 25 segundos contra la IA"
+        },
+        {
+          "id": "0.14.1-11",
+          "content_version": 11,
+          "file": "packs/0.14.1/0.14.1-11.pck",
+          "size": 29784,
+          "sha256": "0406a65039cb43c3d575cba3dc52a74b2a8c2310af6e01360aff973ac640b014",
+          "notes": "Turno de 25 segundos fijos contra la IA"
         }
       ]
     },
@@ -163,6 +171,14 @@
           "size": 29896,
           "sha256": "486dae9f6d890565e80aeafd2a055b3606eb1ce1df73fb988ec6fbddaade5a7f",
           "notes": "Turno de 25 segundos contra la IA"
+        },
+        {
+          "id": "0.15.0-10",
+          "content_version": 10,
+          "file": "packs/0.15.0/0.15.0-10.pck",
+          "size": 29784,
+          "sha256": "0406a65039cb43c3d575cba3dc52a74b2a8c2310af6e01360aff973ac640b014",
+          "notes": "Turno de 25 segundos fijos contra la IA"
         }
       ]
     }
