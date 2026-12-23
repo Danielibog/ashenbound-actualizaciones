@@ -7,7 +7,16 @@
       "packs": []
     },
     "0.14.1": {
-      "packs": []
+      "packs": [
+        {
+          "id": "0.14.1-1",
+          "content_version": 1,
+          "file": "packs/0.14.1/0.14.1-1.pck",
+          "size": 743844,
+          "sha256": "20da01a18d63a02fb5e177e97509fd7e6692e3d09610de371a2eb5a8417b6a4d",
+          "notes": "Intro del estudio, pantalla de carga con búsqueda de actualizaciones y menú principal nuevo"
+        }
+      ]
     },
     "0.15.0": {
       "packs": []
