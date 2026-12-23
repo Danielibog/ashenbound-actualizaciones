@@ -63,6 +63,14 @@
           "size": 37992,
           "sha256": "3760dd0732211da05227e1ec1968bef85b30a34dd0647004ce29394f607e4543",
           "notes": "Nueva moneda: Cristales (tienda)"
+        },
+        {
+          "id": "0.14.1-8",
+          "content_version": 8,
+          "file": "packs/0.14.1/0.14.1-8.pck",
+          "size": 238796,
+          "sha256": "04806a05196cd9a931beed8a7a740cf56344023c06b6212877c1d7c0560df4c6",
+          "notes": "Monedas, mano de 5, límites por turno y nueva interfaz de partida"
         }
       ]
     },
@@ -115,6 +123,14 @@
           "size": 37992,
           "sha256": "3760dd0732211da05227e1ec1968bef85b30a34dd0647004ce29394f607e4543",
           "notes": "Nueva moneda: Cristales (tienda)"
+        },
+        {
+          "id": "0.15.0-7",
+          "content_version": 7,
+          "file": "packs/0.15.0/0.15.0-7.pck",
+          "size": 238796,
+          "sha256": "04806a05196cd9a931beed8a7a740cf56344023c06b6212877c1d7c0560df4c6",
+          "notes": "Monedas, mano de 5, límites por turno y nueva interfaz de partida"
         }
       ]
     }
