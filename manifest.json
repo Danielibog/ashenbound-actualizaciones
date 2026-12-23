@@ -71,6 +71,14 @@
           "size": 238796,
           "sha256": "04806a05196cd9a931beed8a7a740cf56344023c06b6212877c1d7c0560df4c6",
           "notes": "Monedas, mano de 5, límites por turno y nueva interfaz de partida"
+        },
+        {
+          "id": "0.14.1-9",
+          "content_version": 9,
+          "file": "packs/0.14.1/0.14.1-9.pck",
+          "size": 24868,
+          "sha256": "45e832c172944e543f51f8a97327e2b04be228831beb6146874f98da00996cb6",
+          "notes": "Reinicio automático al actualizar"
         }
       ]
     },
@@ -131,6 +139,14 @@
           "size": 238796,
           "sha256": "04806a05196cd9a931beed8a7a740cf56344023c06b6212877c1d7c0560df4c6",
           "notes": "Monedas, mano de 5, límites por turno y nueva interfaz de partida"
+        },
+        {
+          "id": "0.15.0-8",
+          "content_version": 8,
+          "file": "packs/0.15.0/0.15.0-8.pck",
+          "size": 24868,
+          "sha256": "45e832c172944e543f51f8a97327e2b04be228831beb6146874f98da00996cb6",
+          "notes": "Reinicio automático al actualizar"
         }
       ]
     }
