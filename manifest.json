@@ -103,6 +103,14 @@
           "size": 731952,
           "sha256": "f90587e1862318f0ee09b23b1972271954df022f20f722bbe65676888c0dce10",
           "notes": "Ilustraciones nuevas para 4 cartas"
+        },
+        {
+          "id": "0.14.1-13",
+          "content_version": 13,
+          "file": "packs/0.14.1/0.14.1-13.pck",
+          "size": 667348,
+          "sha256": "f244b4ec336c5e9c234f93cead7146249dbcdb30076d3efb3584a02034d11f3f",
+          "notes": "Ilustraciones nuevas para 3 cartas"
         }
       ]
     },
@@ -195,6 +203,14 @@
           "size": 731952,
           "sha256": "f90587e1862318f0ee09b23b1972271954df022f20f722bbe65676888c0dce10",
           "notes": "Ilustraciones nuevas para 4 cartas"
+        },
+        {
+          "id": "0.15.0-12",
+          "content_version": 12,
+          "file": "packs/0.15.0/0.15.0-12.pck",
+          "size": 667348,
+          "sha256": "f244b4ec336c5e9c234f93cead7146249dbcdb30076d3efb3584a02034d11f3f",
+          "notes": "Ilustraciones nuevas para 3 cartas"
         }
       ]
     }
