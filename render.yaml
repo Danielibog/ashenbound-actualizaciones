@@ -1,0 +1,13 @@
+# Plano de Render para el servidor de partidas en línea de Ashenbound.
+# Va en la raíz del repositorio que Render lee; el código, en la carpeta servidor/.
+services:
+  - type: web
+    name: ashenbound-servidor
+    runtime: node
+    plan: free
+    region: virginia
+    rootDir: servidor
+    buildCommand: npm install --omit=dev
+    startCommand: npm start
+    healthCheckPath: /
+    autoDeploy: true

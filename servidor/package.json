@@ -1,0 +1,11 @@
+{
+  "name": "ashenbound-servidor",
+  "version": "1.0.0",
+  "description": "Servidor de salas para las partidas en línea de Ashenbound",
+  "main": "server.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node server.js", "test": "node test.js" },
+  "dependencies": { "ws": "^8.18.0" }
+}
