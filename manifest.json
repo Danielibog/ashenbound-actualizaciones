@@ -79,6 +79,14 @@
           "size": 24868,
           "sha256": "45e832c172944e543f51f8a97327e2b04be228831beb6146874f98da00996cb6",
           "notes": "Reinicio automático al actualizar"
+        },
+        {
+          "id": "0.14.1-10",
+          "content_version": 10,
+          "file": "packs/0.14.1/0.14.1-10.pck",
+          "size": 29896,
+          "sha256": "486dae9f6d890565e80aeafd2a055b3606eb1ce1df73fb988ec6fbddaade5a7f",
+          "notes": "Turno de 25 segundos contra la IA"
         }
       ]
     },
@@ -147,6 +155,14 @@
           "size": 24868,
           "sha256": "45e832c172944e543f51f8a97327e2b04be228831beb6146874f98da00996cb6",
           "notes": "Reinicio automático al actualizar"
+        },
+        {
+          "id": "0.15.0-9",
+          "content_version": 9,
+          "file": "packs/0.15.0/0.15.0-9.pck",
+          "size": 29896,
+          "sha256": "486dae9f6d890565e80aeafd2a055b3606eb1ce1df73fb988ec6fbddaade5a7f",
+          "notes": "Turno de 25 segundos contra la IA"
         }
       ]
     }
