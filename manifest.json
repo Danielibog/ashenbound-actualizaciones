@@ -15,11 +15,28 @@
           "size": 743844,
           "sha256": "20da01a18d63a02fb5e177e97509fd7e6692e3d09610de371a2eb5a8417b6a4d",
           "notes": "Intro del estudio, pantalla de carga con búsqueda de actualizaciones y menú principal nuevo"
+        },
+        {
+          "id": "0.14.1-2",
+          "content_version": 2,
+          "file": "packs/0.14.1/0.14.1-2.pck",
+          "size": 741444,
+          "sha256": "9e45c3ebc97e006ff7fd017b496cfd724be256654ed11d9ad626d92774bf2ff2",
+          "notes": "Nuevas imágenes de la pantalla de carga y del menú principal"
         }
       ]
     },
     "0.15.0": {
-      "packs": []
+      "packs": [
+        {
+          "id": "0.15.0-1",
+          "content_version": 1,
+          "file": "packs/0.15.0/0.15.0-1.pck",
+          "size": 774416,
+          "sha256": "e545924c9af463504f5cb9a9a8d97c49c9d166575ca758952aa585e447c13fcd",
+          "notes": "Nuevas imágenes de la pantalla de carga y del menú principal"
+        }
+      ]
     }
   }
 }
